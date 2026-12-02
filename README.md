@@ -2,7 +2,7 @@
 
 <h1>YaoPlayer <small>（原 mpv-Yaozhi）</small></h1>
 
-<p><strong>简体中文</strong> | <a href="README.en.md" lang="en">English</a></p>
+<p><strong>简体中文</strong>  |  <a href="README.en.md" lang="en">English</a></p>
 
 <p>
   <a href="https://github.com/Yaozhil/mpv-Yaozhi/releases/latest"><img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?logo=windows11&amp;logoColor=white" alt="Platform: Windows 10 / 11" height="20"></a>
