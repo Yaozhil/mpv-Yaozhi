@@ -1,23 +1,33 @@
 [
   {
+    "id": "yaoplayer-playback-hero",
+    "file": "yaoplayer-playback-hero.png",
+    "title": "YaoPlayer 实机播放：字幕、弹幕与底栏音视频信息"
+  },
+  {
+    "id": "pro-media-wall",
+    "file": "pro-media-wall.png",
+    "title": "影视墙：本地、115、夸克入口与最近入库"
+  },
+  {
     "id": "ui-annotated",
     "file": "ui-annotated.png",
-    "title": "mpv-Yaozhi 主界面"
+    "title": "YaoPlayer 主界面"
   },
   {
     "id": "startup-format-badges-playback",
     "file": "startup-format-badges-playback.png",
-    "title": "mpv-Yaozhi 播放界面"
+    "title": "YaoPlayer 播放界面"
   },
   {
     "id": "player-menu",
     "file": "功能界面展示111.png",
-    "title": "杳知功能菜单"
+    "title": "YaoPlayer 中文功能菜单"
   },
   {
-    "id": "config-assistant-7.1",
-    "file": "config-assistant-7.1.png",
-    "title": "杳知 MPV 配置助手 7.1：基础设置、账号与 Cookie、弹幕源及旧配置迁移"
+    "id": "config-assistant-7.7",
+    "file": "config-assistant-7.7.png",
+    "title": "杳知配置助手 7.7 · 基础设置与当前配置"
   },
   {
     "id": "emby-home",
@@ -70,38 +80,43 @@
     "title": "透明白色版起播格式标签"
   },
   {
-    "id": "cinema-remote-library",
-    "file": "cinema-remote-library.png",
-    "title": "手机选片：浏览本地目录与剧集"
+    "id": "cinema-remote-film-wall",
+    "file": "cinema-remote-film-wall.png",
+    "title": "手机电影海报墙"
   },
   {
-    "id": "cinema-remote-controls",
-    "file": "cinema-remote-controls.png",
-    "title": "播放遥控：暂停、进度、音量、字幕与音轨"
+    "id": "cinema-remote-series-wall",
+    "file": "cinema-remote-series-wall.png",
+    "title": "手机剧集海报墙与集数"
   },
   {
-    "id": "cinema-remote-link",
-    "file": "cinema-remote-link.png",
-    "title": "链接播放：识别分享内容并在电脑播放"
+    "id": "cinema-remote-local-wall",
+    "file": "cinema-remote-local-wall.png",
+    "title": "手机本地海报墙与分类"
   },
   {
-    "id": "cinema-remote-danmaku",
-    "file": "cinema-remote-danmaku.png",
-    "title": "弹幕搜索与加载：在手机上查找并控制大屏弹幕"
+    "id": "cinema-remote-library-tabs",
+    "file": "cinema-remote-library-tabs.png",
+    "title": "手机切换海报分组"
   },
   {
-    "id": "cinema-remote-search",
-    "file": "cinema-remote-search.png",
-    "title": "目录搜索与剧集浏览：按关键词查找影片"
+    "id": "cinema-remote-folders",
+    "file": "cinema-remote-folders.png",
+    "title": "手机浏览本地剧集目录"
   },
   {
-    "id": "cinema-remote-playlist",
-    "file": "cinema-remote-playlist.png",
-    "title": "播放列表与选集：查看剧集并选择播放"
+    "id": "cinema-remote-sort",
+    "file": "cinema-remote-sort.png",
+    "title": "手机选片目录排序"
+  },
+  {
+    "id": "cinema-remote-recent",
+    "file": "cinema-remote-recent.png",
+    "title": "手机最近播放"
   },
   {
     "id": "support",
     "file": "赞赏码.png",
-    "title": "支持 mpv-Yaozhi"
+    "title": "支持 YaoPlayer"
   }
 ]

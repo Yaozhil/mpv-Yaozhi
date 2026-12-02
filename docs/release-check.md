@@ -1,30 +1,20 @@
 # 发布前检查
 
-## 推荐发布形态
+## 公开仓与下载包
 
-- Git 仓库：README、功能说明、展示图、清洁配置样例。
-- Release/网盘附件：完整便携整合包 ZIP。
-- 公开清洁版依据：ZIP 内的 `dist/mpv-config-release/`。
+- 公开仓保存说明、展示图与清洁的配置示例。完整安装包及便携包由 [GitHub Releases](https://github.com/Yaozhil/mpv-Yaozhi/releases) 提供。
+- 从公开分支的独立检出准备变更，逐项核对本次文件清单、图片以及最终 Git 差异。
+- 实际交付文件与发行说明一致。明确区分公开版与内测功能，核对版本、平台和下载入口。
 
-## 当前整合包
+## 隐私与素材
 
-```text
-C:\Users\杳知\Desktop\mpv（杳知整合包）6.29.zip
-```
+- 从干净环境准备展示图。逐张检查账号、验证码、二维码、私网地址、本机路径、窗口标题及图片元数据。
+- 样例配置只包含适合公开的设置，移除设备专属值、服务端地址、凭据、签名播放链接与订阅。
+- 公开变更排除个人数据库、播放历史、缓存、日志、运行状态和内测程序载荷。
+- 检查已跟踪文件及拟提交的完整差异。忽略规则只影响未跟踪文件，旧截图或文档需要从提交中移除并更新所有引用。
 
-该 ZIP 顶层包含完整便携播放器和运行目录，更适合作为下载包。仓库同步时应优先取 `dist/mpv-config-release/`，避免把运行缓存和大型二进制直接写入 Git。
+## 发布验证
 
-## 必查项目
-
-- `portable_config/files/`：不应发布个人播放历史、弹幕历史、最近播放、日志。
-- `portable_config/cache/`：不应发布 watch_later、shader cache。
-- `script-opts/file_browser_alist.conf`：公开版应清空 `host`、`username`、`password`。
-- `script-opts/skip_segments.conf`：公开版不应携带个人 TMDb key。
-- `script-opts/trakt_scrobble.conf`：公开版不应携带 Trakt client secret。
-- `mpv.conf`：不应绑定本机 GPU、音频设备或绝对路径。
-
-## 已确认
-
-- 桌面 `mpv_config` 中的 `file_browser_alist.conf` 已清空地址、账号和密码。
-- ZIP 内的 `dist/mpv-config-release/` 未发现运行历史、日志、watch_later、shader cache 或网盘凭据。
-- ZIP 顶层仍包含完整便携播放器、缓存和历史类文件，因此不建议直接作为仓库内容提交。
+- 检查 README 包含的图片、图库索引、发行链接及隐私政策。
+- 分别查看桌面与手机布局，验证图片可打开并关闭。
+- 更新公开包前，在独立干净环境验收播放入口和基础功能。

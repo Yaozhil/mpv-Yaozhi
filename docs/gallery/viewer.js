@@ -140,7 +140,7 @@
     setBusy(`正在加载：${entry.title}`);
     title.textContent = entry.title;
     title.title = entry.title;
-    document.title = `${entry.title} · mpv-Yaozhi 图库`;
+    document.title = `${entry.title} · YaoPlayer 图库`;
     positionLabel.textContent = `${currentIndex + 1} / ${images.length}`;
     previousButton.disabled = images.length < 2;
     nextButton.disabled = images.length < 2;
