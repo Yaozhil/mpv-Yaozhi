@@ -47,13 +47,13 @@
 
 用配置助手调整窗口、显示器、显卡和音频设备，也可以按需迁移旧配置。随包提供的助手版本见对应发行说明
 
-[![杳知配置助手 7.7 基础设置和当前配置详情](docs/images/config-assistant-7.7.png)](https://yaozhil.github.io/mpv-Yaozhi/gallery/#config-assistant-7.7)
+[![杳知配置助手 8.0 基础设置和当前配置详情](https://github.com/Yaozhil/mpv-Yaozhi/blob/main/docs/images/%E9%85%8D%E7%BD%AE%E5%8A%A9%E6%89%8B8.0.png)
 
 </details>
 
 ## 近期精选
 
-> 当前公开版 `1.1.3-1` 主打本地与原盘播放；带 `内测` 标签的功能目前在内测版提供
+> 当前公开版 `1.1.7-2` 主打本地与原盘播放；带 `内测` 标签的功能目前在内测版提供
 
 **画质与 HDR**
 
