@@ -43,7 +43,7 @@
 [![杳知功能菜单](docs/images/功能界面展示111.png)](https://yaozhil.github.io/mpv-Yaozhi/gallery/#player-menu)
 
 <details>
-<summary>查看杳知配置助手 7.7</summary>
+<summary>查看杳知配置助手 8.0 </summary>
 
 用配置助手调整窗口、显示器、显卡和音频设备，也可以按需迁移旧配置。随包提供的助手版本见对应发行说明
 
