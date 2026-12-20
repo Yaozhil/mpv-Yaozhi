@@ -1,8 +1,8 @@
-name: Build Atmos 0.7.0 viewport candidate
+name: Build Atmos 0.8.0 viewport candidate
 on:
   workflow_dispatch:
   push:
-    branches: [codex/omniphony-070-20261014]
+    branches: [codex/omniphony-080-20261221]
     paths:
       - .github/workflows/build-orender-viewport.yml
       - build/feedback/patches/orender-viewport-safe-area.patch
@@ -10,13 +10,15 @@ permissions:
   contents: read
 jobs:
   renderer:
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
     runs-on: windows-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v6
         with:
           repository: mgth/Omniphony
-          ref: 353e135fa01e181bea36d83099a5951fd5c34180
+          ref: 0fc72d78179354e673fa28eb218b68ce8663c5d3
       - uses: actions/checkout@v6
         with:
           path: ci-config
@@ -42,20 +44,25 @@ jobs:
       - name: Build renderer
         working-directory: omniphony-renderer
         run: cargo build --locked --profile release-deploy -p orender_ffi
+      - name: Verify static Windows CRT imports
+        run: python -B scripts/check_windows_crt_imports.py omniphony-renderer/target/release-deploy/orender.dll
       - name: Package review artifact
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force -Path out | Out-Null
           Copy-Item omniphony-renderer/target/release-deploy/orender.dll out/
           Copy-Item omniphony-renderer/orender_ffi/include/orender.h out/
-          Copy-Item omniphony-renderer/Cargo.lock out/
+          (git rev-parse HEAD) | Set-Content -Encoding ascii out/UPSTREAM-COMMIT.txt
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -B -c "import hashlib, pathlib, subprocess; b = subprocess.check_output(['git','show','HEAD:omniphony-renderer/Cargo.lock']); assert hashlib.sha256(b).hexdigest() == '0933f7e4cca0f2241f97190f54af6e8f4f9e38f20a80c4a4ab034212bc756ff7'; pathlib.Path('out/Cargo.lock').write_bytes(b)"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           Copy-Item ci-config/build/feedback/patches/orender-viewport-safe-area.patch out/
           Get-ChildItem -File -Filter 'LICENSE*' | Copy-Item -Destination out/
           Get-ChildItem out -File | Get-FileHash -Algorithm SHA256 |
-            Select-Object Hash,Path | ConvertTo-Json | Set-Content out/SHA256.json
+            Select-Object Hash,@{Name='Path';Expression={Split-Path -Leaf $_.Path}} | ConvertTo-Json | Set-Content out/SHA256.json
       - uses: actions/upload-artifact@v6
         with:
-          name: orender-v0.7.0-viewport-windows-x86_64
+          name: orender-v0.8.0-viewport-windows-x86_64
           path: out/*
           if-no-files-found: error
           retention-days: 7
