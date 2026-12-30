@@ -335,6 +335,14 @@
   <a href="https://yaozhil.github.io/mpv-Yaozhi/gallery/#support" title="点击全屏查看，右上角可关闭"><img src="docs/images/赞赏码.png" alt="支持 YaoPlayer" width="760"></a>
 </p>
 
+# YaoPlayer TV
+
+个人独立开发的 Android TV 本地/网络视频播放器工具，专注电视端解码与播放体验。
+软件仅提供播放器工具本身，不包含、不提供任何影视资源或第三方账号。
+
+- 爱发电主页：https://ifdian.net/a/yaoplayertv
+- 激活页：https://tv.yaoplayer.cn
+
 ## 来源与许可
 
 本项目参考或集成了以下项目及社区成果：
